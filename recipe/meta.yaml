@@ -18,6 +18,7 @@ build:
 requirements:
   host:
     - pip
+    - setuptools
     - python {{ python_min }}
   run:
     - opensearch-py >=1.0.0
@@ -33,6 +34,7 @@ test:
     - pip check
   requires:
     - pip
+    - setuptools
     - python {{ python_min }}
 
 about:
